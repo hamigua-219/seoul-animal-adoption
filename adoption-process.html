@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>認養流程｜首爾動物認養網站</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+  html{scroll-behavior:smooth}
+  body{font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;background:#fff8ec;color:#3f2d20}
+  @keyframes floaty{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-14px) rotate(3deg)}}
+  @keyframes fadeUp{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)}}
+  @keyframes popIn{from{opacity:0;transform:scale(.92) translateY(16px)}to{opacity:1;transform:scale(1) translateY(0)}}
+  @keyframes wiggle{0%,100%{transform:rotate(0)}25%{transform:rotate(-4deg)}75%{transform:rotate(4deg)}}
+  .floaty{animation:floaty 4s ease-in-out infinite}
+  .fade-up{animation:fadeUp .7s ease both}
+  .pop-in{animation:popIn .35s cubic-bezier(.2,1.4,.4,1) both}
+  .card-hover{transition:transform .35s ease,box-shadow .35s ease}
+  .card-hover:hover{transform:translateY(-8px) rotate(-.5deg);box-shadow:0 24px 45px rgba(180,83,9,.20)}
+  .card-hover:hover img{transform:scale(1.07)}
+  .card-hover img{transition:transform .5s ease}
+  .btn-bounce{transition:transform .2s ease,background .2s ease}
+  .btn-bounce:hover{transform:translateY(-2px) scale(1.03)}
+  .btn-bounce:active{transform:scale(.97)}
+  .paw-bg{background-image:radial-gradient(circle at 15% 20%,rgba(251,191,36,.28) 0 90px,transparent 91px),radial-gradient(circle at 85% 10%,rgba(45,212,191,.25) 0 110px,transparent 111px),radial-gradient(circle at 90% 85%,rgba(251,113,133,.22) 0 100px,transparent 101px)}
+  .reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
+  .reveal.visible{opacity:1;transform:none}
+</style>
+</head>
+
+<body>
+
+<header class="sticky top-0 z-40 backdrop-blur bg-[#fff8ec]/85 border-b border-orange-100">
+  <div class="max-w-7xl mx-auto px-4 py-3 flex items-center justify-between gap-3">
+    <a href="index.html" class="flex items-center gap-2 font-black text-lg sm:text-2xl text-orange-700">
+      <span class="text-3xl floaty inline-block">🐾</span><span>首爾動物認養網站</span>
+    </a>
+    <nav class="flex items-center gap-1 sm:gap-2" aria-label="主要導覽">
+      <a class="btn-bounce px-3 sm:px-4 py-2 rounded-full font-bold text-sm sm:text-base bg-white/80 text-orange-700 hover:bg-orange-100" href="index.html">首頁</a>
+      <a class="btn-bounce px-3 sm:px-4 py-2 rounded-full font-bold text-sm sm:text-base bg-white/80 text-orange-700 hover:bg-orange-100" href="volunteer.html">志工招募</a>
+      <a class="btn-bounce px-3 sm:px-4 py-2 rounded-full font-bold text-sm sm:text-base bg-orange-500 text-white shadow-lg shadow-orange-200" href="adoption-process.html">認養流程</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="paw-bg">
+    <div class="max-w-7xl mx-auto px-4 py-16 grid lg:grid-cols-2 gap-10 items-center">
+      <div class="fade-up">
+        <span class="inline-block bg-teal-100 text-teal-800 font-bold px-4 py-1.5 rounded-full mb-5">📋 認養流程</span>
+        <h1 class="text-4xl sm:text-6xl font-black leading-tight">慢慢認識，<br><span class="text-teal-600">認真準備，</span><br>再一起回家</h1>
+        <p class="mt-6 text-lg text-stone-600 leading-relaxed">認養不是把毛小孩帶走就結束，而是從那一天開始，陪牠吃飯、散步、生病時照顧牠，也陪牠慢慢變老。</p>
+        <a href="index.html#animals" class="btn-bounce inline-block mt-8 bg-teal-500 hover:bg-teal-600 text-white font-black px-7 py-3.5 rounded-full shadow-xl shadow-teal-200">先看看毛小孩 →</a>
+      </div>
+      <img src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?auto=format&fit=crop&w=800&q=80" alt="可愛的貓咪" class="fade-up w-full h-[400px] object-cover rounded-[2rem] shadow-2xl rotate-1" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1543466835-00a7907e9de1?auto=format&fit=crop&w=800&q=80'">
+    </div>
+  </section>
+
+  <section class="max-w-6xl mx-auto px-4 py-12">
+    <h2 class="text-3xl sm:text-4xl font-black text-center reveal">認養五步驟</h2>
+    <div class="mt-10 space-y-5">
+      <article class="reveal card-hover bg-white rounded-[1.75rem] p-6 sm:p-8 shadow-lg shadow-orange-100 flex gap-5"><div class="text-5xl shrink-0">🔍</div><div><span class="bg-orange-100 text-orange-700 font-black px-3 py-1 rounded-full text-sm">STEP 1</span><h3 class="text-2xl font-black mt-2">瀏覽與認識</h3><p class="text-stone-500 mt-2 leading-relaxed">先在首頁看看狗狗與貓咪的照片、品種、年齡、個性和健康狀況，找出有興趣的毛小孩。</p></div></article>
+      <article class="reveal card-hover bg-white rounded-[1.75rem] p-6 sm:p-8 shadow-lg shadow-orange-100 flex gap-5"><div class="text-5xl shrink-0">💬</div><div><span class="bg-amber-100 text-amber-700 font-black px-3 py-1 rounded-full text-sm">STEP 2</span><h3 class="text-2xl font-black mt-2">聯絡詢問</h3><p class="text-stone-500 mt-2 leading-relaxed">按下「我想認養」查看聯絡資訊，告訴我們你想詢問哪一隻毛小孩，也可以先問生活習慣與照護需求。</p></div></article>
+      <article class="reveal card-hover bg-white rounded-[1.75rem] p-6 sm:p-8 shadow-lg shadow-orange-100 flex gap-5"><div class="text-5xl shrink-0">🤝</div><div><span class="bg-teal-100 text-teal-700 font-black px-3 py-1 rounded-full text-sm">STEP 3</span><h3 class="text-2xl font-black mt-2">見面互動</h3><p class="text-stone-500 mt-2 leading-relaxed">安排時間親自見面，陪牠散步或玩耍。不要急著抱牠，先讓牠用自己的速度認識你。</p></div></article>
+      <article class="reveal card-hover bg-white rounded-[1.75rem] p-6 sm:p-8 shadow-lg shadow-orange-100 flex gap-5"><div class="text-5xl shrink-0">🏡</div><div><span class="bg-rose-100 text-rose-700 font-black px-3 py-1 rounded-full text-sm">STEP 4</span><h3 class="text-2xl font-black mt-2">環境與準備評估</h3><p class="text-stone-500 mt-2 leading-relaxed">確認家人同意、居家安全、陪伴時間與長期花費，並準備飼料、飲水、休息空間等基本用品。</p></div></article>
+      <article class="reveal card-hover bg-white rounded-[1.75rem] p-6 sm:p-8 shadow-lg shadow-orange-100 flex gap-5"><div class="text-5xl shrink-0">🎉</div><div><span class="bg-purple-100 text-purple-700 font-black px-3 py-1 rounded-full text-sm">STEP 5</span><h3 class="text-2xl font-black mt-2">完成手續，帶牠回家</h3><p class="text-stone-500 mt-2 leading-relaxed">完成認養文件與晶片等相關手續後，就可以帶牠回家。前幾天請給牠安靜空間，慢慢適應新生活。</p></div></article>
+    </div>
+  </section>
+
+  <section class="max-w-7xl mx-auto px-4 py-8 grid md:grid-cols-3 gap-5">
+    <article class="reveal bg-orange-500 text-white rounded-[1.75rem] p-7 shadow-xl"><div class="text-5xl mb-4">⏰</div><h3 class="text-xl font-black">需要多少時間？</h3><p class="mt-2 text-orange-50 leading-relaxed">狗狗需要散步與陪伴，貓咪也需要玩耍和關注。請先想想自己每天能留給牠多少時間。</p></article>
+    <article class="reveal bg-teal-500 text-white rounded-[1.75rem] p-7 shadow-xl"><div class="text-5xl mb-4">💰</div><h3 class="text-xl font-black">需要準備花費嗎？</h3><p class="mt-2 text-teal-50 leading-relaxed">飼料、用品、疫苗與醫療都是長期支出，提前評估能讓照顧更穩定。</p></article>
+    <article class="reveal bg-rose-500 text-white rounded-[1.75rem] p-7 shadow-xl"><div class="text-5xl mb-4">💛</div><h3 class="text-xl font-black">牠不親人怎麼辦？</h3><p class="mt-2 text-rose-50 leading-relaxed">有些毛小孩需要時間建立信任。耐心、規律作息和溫柔陪伴，通常比強迫親近更有效。</p></article>
+  </section>
+
+  <section class="max-w-4xl mx-auto px-4 py-12">
+    <div class="reveal bg-white rounded-[2rem] p-8 sm:p-10 shadow-xl shadow-orange-100 text-center">
+      <div class="text-6xl mb-4 floaty inline-block">🐾</div>
+      <h2 class="text-3xl font-black">準備好遇見牠了嗎？</h2>
+      <p class="text-stone-500 mt-3 leading-relaxed">回到首頁看看 10 隻小狗和 10 隻小貓，也別忘了完成「認養前準備」清單。</p>
+      <div class="mt-7 flex flex-wrap justify-center gap-3">
+        <a href="index.html#animals" class="btn-bounce bg-orange-500 hover:bg-orange-600 text-white font-black px-7 py-3.5 rounded-full">看看毛小孩</a>
+        <a href="volunteer.html" class="btn-bounce bg-white border-2 border-rose-200 text-rose-600 font-black px-7 py-3.5 rounded-full">先當志工也可以</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer id="contact" class="mt-16 bg-[#3f2d20] text-orange-50">
+  <div class="max-w-7xl mx-auto px-4 py-12 grid gap-8 md:grid-cols-3">
+    <div>
+      <h2 class="text-2xl font-black mb-3">🐾 首爾動物認養網站</h2>
+      <p class="text-orange-100/90 leading-relaxed">讓每一隻毛小孩，都有機會遇見願意陪牠一輩子的家人。</p>
+    </div>
+    <div>
+      <h3 class="font-black text-lg mb-3">聯絡資訊（範例佔位）</h3>
+      <ul class="space-y-2 text-orange-100/90">
+        <li>📞 電話：0900-000-000（範例，請自行修改）</li>
+        <li>✉️ 信箱：example@example.com（範例，請自行修改）</li>
+        <li>📍 地址：首爾市範例地址（請自行修改）</li>
+      </ul>
+    </div>
+    <div>
+      <h3 class="font-black text-lg mb-3">快速連結</h3>
+      <ul class="space-y-2">
+        <li><a class="hover:text-amber-300 underline-offset-4 hover:underline" href="index.html">首頁</a></li>
+        <li><a class="hover:text-amber-300 underline-offset-4 hover:underline" href="volunteer.html">志工招募</a></li>
+        <li><a class="hover:text-amber-300 underline-offset-4 hover:underline" href="adoption-process.html">認養流程</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="border-t border-white/10 py-4 text-center text-sm text-orange-100/70">本網站為作業範例，動物與聯絡資料皆為示意內容。</div>
+</footer>
+<script>
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('visible')}),{threshold:.12});
+  document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
+
